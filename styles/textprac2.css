@@ -1,0 +1,21 @@
+<style>
+p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+    .first{
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+    .smth{
+        font-weight: lighter;
+        color: gray;
+    }
+    .second{
+        margin-bottom: 25px;
+        margin-top: 0px;
+    }
+    .idk{
+        color: rgb(0, 187, 255);
+    }
+</style>

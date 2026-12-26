@@ -15,7 +15,7 @@
     text-align: center;
     margin-bottom: 10px;
 }
-.pro{
+.Pro{
     font-weight: 900;
     font-size: xx-large;
     text-align: center;
@@ -40,8 +40,3 @@
     margin-left: 815px;
     cursor: pointer;
 </style>
-<p class="new">New</p>
-<p class="Mac">MacBook Pro</p>
-<p class="Pro">Supercharged for pros.</p>
-<p class="price">from $1999</p>
-<p class="but">Buy</p>
