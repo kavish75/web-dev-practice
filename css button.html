@@ -7,7 +7,14 @@
         border-radius: 25px;
         cursor: pointer;
         margin-left: 20px;
+        transition: background-color 0.15s, box-shadow 0.15s;
     }
+    .amazon-button:hover{
+        background-color: rgb(228, 191, 4);
+        box-shadow: 3px 5px 10px rgba(0,0,0,0.2);
+
+    }
+
 
     .uber-button{
         background-color: black;
@@ -16,6 +23,10 @@
         height: 50px;
         width: 140px;
         cursor:pointer;
+        transition: opacity 0.15s;
+    }
+    .uber-button:hover{
+        opacity: 0.6;
     }
 </style>
 <button class="uber-button">
