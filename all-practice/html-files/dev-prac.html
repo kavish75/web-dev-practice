@@ -24,12 +24,15 @@
                 font-weight:bolder;
                 padding-left: 20px;
                 font-size: larger;
+                margin-bottom: 0px;
             }
             .friends{
                 font-weight: lighter;
                 color: gray;
-                padding-left: 20px;
+                padding-left: 0px;
                 font-size: larger;
+                margin-left: 0px;
+                vertical-align: top;
             }
             .add{
                 background-color: rgb(30, 107, 249);
@@ -40,47 +43,122 @@
                 height: 50px;
                 border-radius: 5px;
                 margin-bottom: 20px;
-                margin-left: 10px;
+                margin-left: 15px;
                 cursor: pointer;
+            }
+            .pfp{
+                width: 40px;
+                height: 40px;
+                object-fit: cover;
+                border-radius: 50px;
+                margin-right: 0px;
+                margin-left: 0px;
+                vertical-align :middle;
+            }
+            .thumbnail{
+                display: inline-block;
+                width: 50px;
+                margin-left: 15px;
+            }
+            .dost{
+                display: inline-block;
+                width: 150px;
+                margin-left: 0px;
+            }
+            .centre{
+                margin-top: 0px;
+                margin-bottom: 5px
             }
         </style>
     </head>
     <body>
         <div class="dp">
-            <img class="im" src="../images/1385244.png">
-            <p class="name">
-                Couple
-            </p>
-            <p class="friends">
-                2 mutual friends
-            </p>
-            <button class="add">
+            <div>
+                <img class="im" src="../images/1385244.png">
+            </div>
+            <div>
+                <div>
+                    <p class="name">
+                    Couple
+                    </p>
+                </div>
+                <div class="centre">
+                    <div class="thumbnail">
+                        <img class="pfp" src="../images/dan5.png">
+                    </div>
+                    <div class="dost">
+                        <p class="friends">
+                        2 mutual friends
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <button class="add">
                 Add Friends
-            </button>
+                </button>
+            </div>
         </div>
+
+
+
+        
         <div class="dp">
-            <img class="im" src="../images/dan3.png">
-            <p class="name">
-                Momo Ayase
-            </p>
-            <p class="friends">
-                3 mutual friends
-            </p>
-            <button class="add">
+            <div>
+                <img class="im" src="../images/dan2.png">
+            </div>
+            <div>
+                <div>
+                    <p class="name">
+                    Okarun
+                    </p>
+                </div>
+                <div class="centre">
+                    <div class="thumbnail">
+                        <img class="pfp" src="../images/dan5.png">
+                    </div>
+                    <div class="dost">
+                        <p class="friends">
+                        2 mutual friends
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <button class="add">
                 Add Friends
-            </button>
+                </button>
+            </div>
         </div>
+
+
         <div class="dp">
-            <img class="im" src="../images/dan2.png">
-            <p class="name">
-                Okarun
-            </p>
-            <p class="friends">
-                4 mutual friends
-            </p>
-            <button class="add">
+            <div>
+                <img class="im" src="../images/dan3.png">
+            </div>
+            <div>
+                <div>
+                    <p class="name">
+                    MomoAyase
+                    </p>
+                </div>
+                <div class="centre">
+                    <div class="thumbnail">
+                        <img class="pfp" src="../images/dan5.png">
+                    </div>
+                    <div class="dost">
+                        <p class="friends">
+                        2 mutual friends
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <button class="add">
                 Add Friends
-            </button>
+                </button>
+            </div>
         </div>
+
     </body>
 </html>

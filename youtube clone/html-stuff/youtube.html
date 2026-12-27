@@ -1,10 +1,21 @@
 <!DOCTYPE html>
 <html>
     <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
         <title>
             YouTube.com Clone
         </title>
+
         <style>
+            p{
+                font-family: Roboto, Arial, Helvetica, sans-serif;
+                margin-top: 0px;
+                margin-bottom: 0px;
+            }
             .thumbnail{
                 width: 300px
             }
@@ -13,16 +24,19 @@
                     display: block;
             }
             .video-title{
+                font-size: 14px;
+                font-weight: 500;
+                margin-bottom: 8px;
+                line-height: 20px;
             }
             .name{
-                color: grey;
+                color: rgb(96, 96, 96);
                 font-size: small;
-                margin-bottom: 5px;
+                margin-bottom: 3px;
             }
             .views{
-                color: gray;
+                color: rgb(96, 96, 96);
                 font-size: small;
-                margin-top: 0px;
             }
             .video-preview{
                 width: 300px;
@@ -30,35 +44,79 @@
                 vertical-align: top;
                 margin-left: 15px;
             }
+            .pfp{
+                display: inline-block;
+                width: 30px;
+                vertical-align: top;
+                margin-right: 10px;
+            }
+            .content{
+                display: inline-block;
+                width:255px;
+            }
+            .photo{
+                width: 100%;
+                border-radius: 50px;
+            }
+            .thumbnail{
+                margin-top: 5px;
+            }
         </style>
     </head>
+
     <body>
+
         <input class="search-box" type="text" placeholder="Search">
+
         <div class="video-preview">
-            <img class="thumbnail" src="../thumbnails/thumbnail-1.webp">
-        <p class="video-title">
-            Talking Tech and AI with Google CEO Sundar Pichai!
-        </p>
-        <p class="name">
-            Marques Brownlee
-        </p>
-        <p class="views">
-            3.4M views &#183 6 months ago
-        </p>
+            <div>
+                <img class="thumbnail" src="../thumbnails/thumbnail-1.webp">
+            </div>
+            <div class="thumbnail">
+                <div class="pfp">
+                    <img class="photo" src="../pfp/channel-1.jpeg">
+                </div>
+                <div class="content">
+                    <p class="video-title">
+                        Talking Tech and AI with Google CEO Sundar Pichai!
+                    </p>
+                    <p class="name">
+                         Marques Brownlee
+                    </p>
+                    <p class="views">
+                        3.4M views &#183 6 months ago
+                    </p>
+                </div>
+
+            </div>
+
         </div>
 
 
         <div class="video-preview">
-            <img class="thumbnail" src="../thumbnails/thumbnail-2.webp">
-        <p class="video-title">
-            Try Not To Laugh Challenge #9
-        </p>
-        <p class="name">
-            Markiplier
-        </p>
-        <p class="views">
-            319M views &#183 4 years ago
-        </p>
+            <div>
+                <img class="thumbnail" src="../thumbnails/thumbnail-2.webp">
+            </div>
+            <div class="thumbnail">
+                <div class="pfp">
+                    <img class="photo" src="../pfp/channel-2.jpeg">
+                </div>
+                <div class="content">
+                    <p class="video-title">
+                        Try Not To Laught Challenge #9
+                    </p>
+                    <p class="name">
+                         Markiplier
+                    </p>
+                    <p class="views">
+                        19M views &#183 4 years ago
+                    </p>
+                </div>
+
+            </div>
+
         </div>
+
+
     </body>
 </html>
