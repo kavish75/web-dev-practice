@@ -10,53 +10,35 @@
             YouTube.com Clone
         </title>
 
-        <style>
-            p{
-                font-family: Roboto, Arial, Helvetica, sans-serif;
-                margin-top: 0px;
-                margin-bottom: 0px;
-            }
-            .thumbnail{
-                width: 100%;
-            }
-            .search-box{
-                    font-size: 20px;
-                    display: block;
-            }
-            .video-title{
-                font-size: 14px;
-                font-weight: 500;
-                margin-bottom: 8px;
-                line-height: 20px;
-            }
-            .name{
-                color: rgb(96, 96, 96);
-                font-size: small;
-                margin-bottom: 3px;
-            }
-            .views{
-                color: rgb(96, 96, 96);
-                font-size: small;
-            }
-            .photo{
-                width: 100%;
-                border-radius: 50px;
-            }
-            .bottom{
-                margin-top: 5px;
-            }
-            .total{
-                display: grid;
-                grid-template-columns: 1fr 1fr 1fr;
-                column-gap: 16px;
-                row-gap: 40px;
-            }
-        </style>
+        <link rel="stylesheet" href="../css-stuff/general.css">
+        <link rel="stylesheet" href="../css-stuff/header.css">
+        <link rel="stylesheet" href="../css-stuff/videos.css">
+
     </head>
 
     <body>
 
-        <input class="search-box" type="text" placeholder="Search">
+        <div class="header">
+            <div class="left">
+                    <img class="hmicon" src="../icons/hamburger-menu.svg">
+                    <img class="yticon" src="../icons/youtube-logo.svg">
+            </div>
+            <div class="middle">
+                <input class="search-box" type="text" placeholder="Search">
+                <button  class="searchiconbut" >
+                    <img class="searchicon" src="../icons/search.svg">
+                </button>
+                <button class="vsiconbut" >
+                    <img class="vsicon" src="../icons/voice-search-icon.svg">
+                </button>
+            </div>
+            <div class="right">
+                <img class="uploadicon" src="../icons/upload.svg">
+                <img class="ytappsicon" src="../icons/youtube-apps.svg">
+                <img class="notificon" src="../pfp/notifications.svg">
+                <img class="mychannel" src="../pfp/my-channel.jpeg">
+            </div>
+        </div>
         
         <div class="total">
 
@@ -65,7 +47,7 @@
                     <img class="thumbnail" src="../thumbnails/thumbnail-1.webp">
                 </div>
                 <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 50px 1fr; column-gap: 15px;" >
+                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
                         <div class="pfp">
                             <img class="photo" src="../pfp/channel-1.jpeg">
                         </div>
@@ -92,7 +74,7 @@
                     <img class="thumbnail" src="../thumbnails/thumbnail-2.webp">
                 </div>
                 <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 50px 1fr; column-gap: 15px;" >
+                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
                         <div class="pfp">
                             <img class="photo" src="../pfp/channel-2.jpeg">
                         </div>
@@ -118,7 +100,7 @@
                     <img class="thumbnail" src="../thumbnails/thumbnail-3.webp">
                 </div>
                 <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 50px 1fr; column-gap: 15px;" >
+                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
                         <div class="pfp">
                             <img class="photo" src="../pfp/channel-3.jpeg">
                         </div>
@@ -145,7 +127,7 @@
                     <img class="thumbnail" src="../thumbnails/thumbnail-4.webp">
                 </div>
                 <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 50px 1fr; column-gap: 15px;" >
+                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
                         <div class="pfp">
                             <img class="photo" src="../pfp/channel-4.jpeg">
                         </div>
@@ -171,7 +153,7 @@
                     <img class="thumbnail" src="../thumbnails/thumbnail-5.webp">
                 </div>
                 <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 50px 1fr; column-gap: 15px;" >
+                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
                         <div class="pfp">
                             <img class="photo" src="../pfp/channel-5.jpeg">
                         </div>
@@ -198,7 +180,7 @@
                     <img class="thumbnail" src="../thumbnails/thumbnail-6.webp">
                 </div>
                 <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 50px 1fr; column-gap: 15px;" >
+                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
                         <div class="pfp">
                             <img class="photo" src="../pfp/channel-6.jpeg">
                         </div>
