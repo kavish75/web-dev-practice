@@ -3,8 +3,16 @@
     flex-direction: row;
     border: none;
     height: 56px;
-    margin-bottom: 60px;
     justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(213, 212, 212);
+    border-bottom-style: solid;
+    z-index: 9;
 }
 .left{
     width: 240px;
@@ -16,7 +24,7 @@
 .hmicon{
     height: 35px;
     width: 25px;
-    margin-left: 15px;
+    margin-left: 25px;
     margin-right: 24px;
 }
 
@@ -36,7 +44,7 @@
     background-color: rgb(246, 245, 245);
     border: solid;
     border-width: 1px;
-    border-color: rgb(147, 147, 147);
+    border-color:rgb(213, 212, 212);
     border-radius: 1px;
     margin-left: -0.5px;
 }
@@ -94,7 +102,7 @@
         max-width: 360px;
         height: 40px;
         border: solid;
-        border-color: rgb(147, 147, 147);
+        border-color: rgb(213, 212, 212);
         border-radius: 1px;
         border-width: 0.9px;
         flex:1;
@@ -107,4 +115,41 @@
     font-family: Roboto,Arial, Helvetica, sans-serif;
     color: rgb(147, 147, 147);
     font-size: smaller;
+}
+
+.videobox{
+    position: relative;
+}
+.time{
+    position: absolute;
+    background-color: black;
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: white;
+    bottom: 10px;
+    right: 6px;
+    padding: 4px;
+    border-radius: 2px;
+}
+
+.notdiv{
+    position: relative;
+}
+
+.noofnot{
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+    background-color: rgb(204, 0, 0);
+    color: white;
+    font-size: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    font-weight: light;
+    padding-right: 5px;
+    padding-left: 5px;
+    border-radius: 10px;
+    position: absolute;
+    top: -1px;
+    right: -4px;
+    
 }

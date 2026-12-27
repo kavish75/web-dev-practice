@@ -1,0 +1,51 @@
+.sidebar{
+    background-color: white;
+    position: fixed;
+    z-index: 10;
+    bottom: 0;
+    left: 0;
+    top:56px;
+    width: 75px;
+}
+.homeicon{
+    width: 25px;
+    height: 25px;
+    margin-left: 23px;
+    margin-top:30px;
+}
+.exploreicon{
+    width: 25px;
+    height: 25px;
+    margin-left: 23px;
+    margin-top:30px;
+}
+.subicon{
+    width: 25px;
+    height: 25px;
+    margin-left: 23px;
+    margin-top:30px;
+}
+.origicon{
+    width: 25px;
+    height: 25px;
+    margin-left: 23px;
+    margin-top:30px;
+}
+.ytmuicon{
+    width: 25px;
+    height: 25px;
+    margin-left: 23px;
+    margin-top:30px;
+}
+.libicon{
+    width: 25px;
+    height: 25px;
+    margin-left: 23px;
+    margin-top:30px;
+}
+.sidefont{
+    font-size: 10px;
+    font-weight: light;
+    margin-right: 5px;
+    text-align: center;
+}
