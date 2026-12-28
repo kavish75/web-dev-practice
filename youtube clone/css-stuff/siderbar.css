@@ -6,46 +6,58 @@
     left: 0;
     top:56px;
     width: 75px;
+    padding-top: 4px;
 }
-.homeicon{
-    width: 25px;
-    height: 25px;
-    margin-left: 23px;
-    margin-top:30px;
+
+
+.sidelem img{
+    width: 23px;
+    height: 23px;
+    margin-top: 10px;
+} 
+.sidelem{
+    height: 73px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
-.exploreicon{
-    width: 25px;
-    height: 25px;
-    margin-left: 23px;
-    margin-top:30px;
+
+.sidelem:hover{
+    background-color: rgb(231, 231, 231);
 }
-.subicon{
-    width: 25px;
-    height: 25px;
-    margin-left: 23px;
-    margin-top:30px;
-}
-.origicon{
-    width: 25px;
-    height: 25px;
-    margin-left: 23px;
-    margin-top:30px;
-}
-.ytmuicon{
-    width: 25px;
-    height: 25px;
-    margin-left: 23px;
-    margin-top:30px;
-}
-.libicon{
-    width: 25px;
-    height: 25px;
-    margin-left: 23px;
-    margin-top:30px;
-}
+
+
+
 .sidefont{
+    font-family: Roboto, Arial, Helvetica, sans-serif;
     font-size: 10px;
     font-weight: light;
-    margin-right: 5px;
     text-align: center;
+    padding-top: 6px;
+}
+
+
+@media(min-width:1125px){
+    .sidebar{
+        width :200px;
+    }
+    .sidelem{
+        flex-direction: row;
+        justify-content:flex-start ;
+        height: 80px;
+        align-items: center;
+    }
+
+    .sidelem img{
+        width: 46px;
+        height: 46px;
+    }
+
+    .sidefont{
+        font-size: 16px;
+        padding-left: 25px;
+        padding-top: 10px;
+    }
 }

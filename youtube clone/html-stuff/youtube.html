@@ -18,22 +18,36 @@
     </head>
 
     <body>
-        <div class="sidebar">
-            <img class="homeicon" src="../sidebar-icon/home.svg">
-            <p class="sidefont">Home</p>
-            <img class="exploreicon" src="../sidebar-icon/explore.svg">
-            <p class="sidefont">Explore</p>
-            <img class="subicon" src="../sidebar-icon/subscriptions.svg">
-            <p class="sidefont">Subscriptions</p>
-            <img class="origicon" src="../sidebar-icon/originals.svg">
-            <p class="sidefont">Originals</p>
-            <img class="ytmuicon" src="../sidebar-icon/youtube-music.svg">
-            <p class="sidefont">YouTube Music</p>
-            <img class="libicon" src="../sidebar-icon/library.svg">
-            <p class="sidefont">Library</p>
+        <nav class="sidebar">
+            <div class="sidelem">
+                <img class="homeicon" src="../sidebar-icon/home.svg">
+                <p class="sidefont">Home</p>
+            </div>
+            <div class="sidelem">
+                <img class="exploreicon" src="../sidebar-icon/explore.svg">
+                <p class="sidefont">Explore</p>   
+            </div>
+            <div class="sidelem">
+                <img class="subicon" src="../sidebar-icon/subscriptions.svg">
+                <p class="sidefont">Subscriptions</p>
+            </div>
+            <div class="sidelem">
+                <img class="origicon" src="../sidebar-icon/originals.svg">
+                <p class="sidefont">Originals</p>
+            </div>
+            <div class="sidelem">
+                <img class="ytmuicon" src="../sidebar-icon/youtube-music.svg">
+                <p class="sidefont">YouTube Music</p>
+            </div>
+            <div class="sidelem">
+                <img class="libicon" src="../sidebar-icon/library.svg">
+                <p class="sidefont">Library</p>
+            </nav>
+    
+            
         </div>
 
-        <div class="header">
+        <header class="header">
             <div class="left">
                     <img class="hmicon" src="../icons/hamburger-menu.svg">
                     <img class="yticon" src="../icons/youtube-logo.svg">
@@ -42,192 +56,272 @@
                 <input class="search-box" type="text" placeholder="Search">
                 <button  class="searchiconbut" >
                     <img class="searchicon" src="../icons/search.svg">
+                    <div class="tooltip">Search</div>
                 </button>
                 <button class="vsiconbut" >
                     <img class="vsicon" src="../icons/voice-search-icon.svg">
+                    <div class="tooltip">Search with your voice</div>
                 </button>
             </div>
             <div class="right">
-                <img class="uploadicon" src="../icons/upload.svg">
-                <img class="ytappsicon" src="../icons/youtube-apps.svg">
+                <div class="righticonbox">
+                    <img class="uploadicon" src="../icons/upload.svg">
+                    <div class="tooltip">Create</div>
+                </div>
+
+                <div class="righticonbox">
+                    <img class="ytappsicon" src="../icons/youtube-apps.svg">
+                    <div class="tooltip">YouTube apps</div>
+                </div>
+
                 <div class="notdiv">
                     <img class="notificon" src="../pfp/notifications.svg">
+                    <div class="tooltip">Notifications</div>
                     <div class="noofnot">3</div>
                 </div>
                 <img class="mychannel" src="../pfp/my-channel.jpeg">
             </div>
-        </div>
-        
-        <div class="total">
+        </header>
 
-            <div class="video-preview">
-                <div class="videobox">
-                    <img class="thumbnail" src="../thumbnails/thumbnail-1.webp">
-                    <div class="time">14:20</div>
+        <main>
+            
+            <section class="total">
+
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY">
+                            <img class="thumbnail" src="../thumbnails/thumbnail-1.webp">
+                        </a>
+                        
+                        <div class="time">14:20</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
+                            <div class="pfp">
+                                <a href="https://www.youtube.com/c/mkbhd">
+                                    <img class="photo" src="../pfp/channel-1.jpeg">
+                                </a>
+                                
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=n2RNcPRtAiY">
+                                    Talking Tech and AI with Google CEO Sundar Pichai!
+                                </a>
+                                <a class="name" href="https://www.youtube.com/c/mkbhd">
+                                    Marques Brownlee
+                                </a>
+                                <p class="views">
+                                    3.4M views &#183 6 months ago
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
                 </div>
-                <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
-                        <div class="pfp">
-                            <img class="photo" src="../pfp/channel-1.jpeg">
-                        </div>
-                        <div class="content">
-                            <p class="video-title">
-                                Talking Tech and AI with Google CEO Sundar Pichai!
-                            </p>
-                            <p class="name">
-                                Marques Brownlee
-                            </p>
-                            <p class="views">
-                                3.4M views &#183 6 months ago
-                            </p>
-                        </div>
 
+
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a class="video-title" href="https://www.youtube.com/watch?v=mP0RAo9SKZk">
+                            <img class="thumbnail" src="../thumbnails/thumbnail-2.webp">
+                        </a>    
+                        
+                        <div class="time">8:22</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
+                            <div class="pfp">
+
+                                <a href="https://www.youtube.com/c/markiplier">
+                                    <img class="photo" src="../pfp/channel-2.jpeg">
+                                </a>
+                                
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=mP0RAo9SKZk">
+                                    Try Not To Laugh Challenge #9
+                                </a>
+                                <a class="name" href="https://www.youtube.com/c/markiplier">
+                                    Markiplier
+                                </a>
+                                <p class="views">
+                                    19M views &#183 4 years ago
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w">
+                            <img class="thumbnail" src="../thumbnails/thumbnail-3.webp">
+                        </a>
+                        
+                        <div class="time">9:13</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
+                            <div class="pfp">
+                                <a href="https://www.youtube.com/user/SSSniperWolf">
+                                    <img class="photo" src="../pfp/channel-3.jpeg">
+                                </a>
+                                
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=FgjPQQeTh1w">
+                                    Crazy Tik Toks Taken Moments Before DISASTER
+                                </a>
+                                <a class="name" href="https://www.youtube.com/user/SSSniperWolf">
+                                    SSSniperWolf
+                                </a>
+                                <p class="views">
+                                    12M views &#183 1 year ago
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a href="https://www.youtube.com/watch?v=094y1Z2wpJg" >
+                            <img class="thumbnail" src="../thumbnails/thumbnail-4.webp">
+                        </a>
+                        
+                        <div class="time">22:09</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
+                            <div class="pfp">
+                                <a href="https://www.youtube.com/c/veritasium">
+                                    <img class="photo" src="../pfp/channel-4.jpeg">
+                                </a>
+                                
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=094y1Z2wpJg" >
+                                    The Simplest Math Problem No One Can Solve - Collatz Conjecture
+                                </a>
+                                <a class="name" href="https://www.youtube.com/c/veritasium">
+                                    Veritasium
+                                </a>
+                                <p class="views">
+                                    18M views &#183 4 months ago
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a href="https://www.youtube.com/watch?v=86CQq3pKSUw">
+                            <img class="thumbnail" src="../thumbnails/thumbnail-5.webp">
+                        </a>
+                        
+                        <div class="time">11:17</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
+                            <div class="pfp">
+                                <a class="name" href="https://www.youtube.com/c/CSDojo">
+                                    <img class="photo" src="../pfp/channel-5.jpeg">
+                                </a>
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=86CQq3pKSUw">
+                                    Kadane's Algorithm to Maximum Sum Subarray Problem
+                                </a>
+                                <a class="name" href="https://www.youtube.com/c/CSDojo">
+                                    CS Dojo
+                                </a>
+                                <p class="views">
+                                    519K views &#183 5 years ago
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg">
+                            <img class="thumbnail" src="../thumbnails/thumbnail-6.webp">
+                        </a>
+                        
+                        <div class="time">19:59</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
+                            <div class="pfp">
+                                <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA">
+                                    <img class="photo" src="../pfp/channel-6.jpeg">
+                                </a>
+                                
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=yXWw0_UfSFg">
+                                    Anything You Can Fit In The Circle I’ll Pay For
+                                </a>
+                                <a class="name" href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA">
+                                    MrBeast
+                                </a>
+                                <p class="views">
+                                    141M views &#183 1 year ago
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                
+                <div class="video-preview">
+                    <div class="videobox">
+                        <a href="https://www.youtube.com/watch?v=FKPw0JcmFrE">
+                            <img class="thumbnail" src="../thumbnails/thumbnail-7.webp">
+                        </a>
+                        <div class="time">33:33</div>
+                    </div>
+                    <div class="bottom">
+                        <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;">
+                            <div class="pfp">
+                                <a href="https://www.youtube.com/@mkbhd">
+                                    <img class="photo" src="../pfp/channel-1.jpeg">
+                                </a>
+                            </div>
+                            <div class="content">
+                                <a class="video-title" href="https://www.youtube.com/watch?v=FKPw0JcmFrE">
+                                    Smartphone Awards 2026!
+                                </a>
+                                <a class="name" href="https://www.youtube.com/@mkbhd">
+                                    Marques Brownlee
+                                </a>
+                                <p class="views">
+                                    5.1M views &#183; 12 days ago
+                                </p>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-            </div>
 
 
-            <div class="video-preview">
-                <div class="videobox">
-                    <img class="thumbnail" src="../thumbnails/thumbnail-2.webp">
-                    <div class="time">8:22</div>
-                </div>
-                <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
-                        <div class="pfp">
-                            <img class="photo" src="../pfp/channel-2.jpeg">
-                        </div>
-                        <div class="content">
-                            <p class="video-title">
-                                Try Not To Laugh Challenge #9
-                            </p>
-                            <p class="name">
-                                Markiplier
-                            </p>
-                            <p class="views">
-                                19M views &#183 4 years ago
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="video-preview">
-                <div class="videobox">
-                    <img class="thumbnail" src="../thumbnails/thumbnail-3.webp">
-                    <div class="time">9:13</div>
-                </div>
-                <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
-                        <div class="pfp">
-                            <img class="photo" src="../pfp/channel-3.jpeg">
-                        </div>
-                        <div class="content">
-                            <p class="video-title">
-                                Crazy Tik Toks Taken Moments Before DISASTER
-                            </p>
-                            <p class="name">
-                                SSSniperWolf
-                            </p>
-                            <p class="views">
-                                12M views &#183 1 year ago
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="video-preview">
-                <div class="videobox">
-                    <img class="thumbnail" src="../thumbnails/thumbnail-4.webp">
-                    <div class="time">22:09</div>
-                </div>
-                <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
-                        <div class="pfp">
-                            <img class="photo" src="../pfp/channel-4.jpeg">
-                        </div>
-                        <div class="content">
-                            <p class="video-title">
-                                The Simplest Math Problem No One Can Solve - Collatz Conjecture
-                            </p>
-                            <p class="name">
-                                Veritasium
-                            </p>
-                            <p class="views">
-                                18M views &#183 4 months ago
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="video-preview">
-                <div class="videobox">
-                    <img class="thumbnail" src="../thumbnails/thumbnail-5.webp">
-                    <div class="time">11:17</div>
-                </div>
-                <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
-                        <div class="pfp">
-                            <img class="photo" src="../pfp/channel-5.jpeg">
-                        </div>
-                        <div class="content">
-                            <p class="video-title">
-                                Kadane's Algorithm to Maximum Sum Subarray Problem
-                            </p>
-                            <p class="name">
-                                CS Dojo
-                            </p>
-                            <p class="views">
-                                519K views &#183 5 years ago
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="video-preview">
-                <div class="videobox">
-                    <img class="thumbnail" src="../thumbnails/thumbnail-6.webp">
-                    <div class="time">19:59</div>
-                </div>
-                <div class="bottom">
-                    <div style="display: grid; grid-template-columns: 35px 1fr; column-gap: 15px;" >
-                        <div class="pfp">
-                            <img class="photo" src="../pfp/channel-6.jpeg">
-                        </div>
-                        <div class="content">
-                            <p class="video-title">
-                                Anything You Can Fit In The Circle I’ll Pay For
-                            </p>
-                            <p class="name">
-                                MrBeast
-                            </p>
-                            <p class="views">
-                                141M views &#183 1 year ago
-                            </p>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
-
-
-        </div>
-
+            </section>
+        </main>    
+        <!--This is a commnet YAAAY END-->
     </body>
 </html>
